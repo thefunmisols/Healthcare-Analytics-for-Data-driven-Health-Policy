@@ -21,7 +21,7 @@ How do admissions change over time?
 What demographic groups require more healthcare attention?
 How does healthcare cost vary across patients and services?
 
-Without proper visualization, it becomes difficult to identify trends, allocate resources efficiently, and design effective health policies, this project solves this problem.
+Without proper visualization, it becomes difficult to identify trends, allocate resources efficiently, and design effective health policies, this solves this problem.
 
 **Dataset Description**
 
