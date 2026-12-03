@@ -1,6 +1,8 @@
 # Healthcare Analytics for Citizens Health Policies
 The aim of the project was to analyze & visualize healthcare data to get insights that could support the government in making informed health policies for citizens.  The solution focused on transforming raw data into a clear, interactive dashboard that highlights trends in patient demographics, disease patterns, hospital performance, and healthcare use.
 
+<img width="604" height="336" alt="Healthcare Analytics Dashboard" src="https://github.com/user-attachments/assets/b89086d4-75f1-40b7-885d-81d69ba07211" />
+
 **Project Overview**
 
 This project presents an interactive Healthcare Analytics Dashboard built using Power BI to analyze patient records across hospitals, doctors, and healthcare services.
